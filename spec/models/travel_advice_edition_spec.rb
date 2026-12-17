@@ -109,23 +109,27 @@ describe TravelAdviceEdition do
 
       it "allows publishing draft editions" do
         ta = create(:travel_advice_edition)
-        expect(ta.publish).to be true
+        expect(ta.publish).to be_truthy
+        expect(ta).to be_published
       end
 
       it "allows publishing scheduled editions" do
         ta = create(:scheduled_travel_advice_edition)
-        expect(ta.publish).to be true
+        expect(ta.publish).to be_truthy
+        expect(ta).to be_published
       end
 
       it "allows 'save & publish'" do
         ta = create(:travel_advice_edition)
         ta.title = "Foo"
-        expect(ta.publish).to be true
+        expect(ta.publish).to be_truthy
+        expect(ta).to be_published
       end
 
       it "allows archiving published editions" do
         ta = create(:published_travel_advice_edition)
-        expect(ta.archive).to be true
+        expect(ta.archive).to be_truthy
+        expect(ta).to be_archived
       end
 
       it "does NOT allow 'save & archive'" do
