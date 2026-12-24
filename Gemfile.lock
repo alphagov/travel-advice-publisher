@@ -1,7 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    Ascii85 (2.0.1)
+    Ascii85 (3.0.0)
     action_text-trix (2.1.21)
       railties
     actioncable (8.1.4.1)
@@ -78,7 +78,7 @@ GEM
       uri (>= 0.13.1)
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
-    afm (1.0.0)
+    afm (1.0.1)
     anonymous_loader (0.1.6)
       version_gem (~> 1.1, >= 1.1.18)
     ast (2.4.3)
@@ -230,7 +230,7 @@ GEM
       puma
       selenium-webdriver (>= 4.0)
     hashdiff (2.0.0)
-    hashery (2.1.2)
+    hashery (2.2.2)
     hashie (6.0.0)
       logger
     htmlentities (4.4.2)
@@ -533,8 +533,8 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    pdf-reader (2.16.0)
-      Ascii85 (>= 1.0, < 3.0, != 2.0.0)
+    pdf-reader (2.17.0)
+      Ascii85 (>= 1.0, < 4.0, != 2.0.0)
       afm (>= 0.2.1, < 2)
       hashery (~> 2.0)
       ttfunk
